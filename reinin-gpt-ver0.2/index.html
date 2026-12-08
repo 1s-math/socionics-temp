@@ -1,1 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Socionics Reinin Dichotomies tool.">
+  <title>Socionics — Reinin Dichotomies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="site-name">SOCIONICS</a>
+    <nav>
+      <a href="index.html" class="active">Reinin Tool</a>
+      <a href="theory.html">Theory</a>
+    </nav>
+  </header>
 
+  <main>
+    <section class="intro">
+      <p class="eyebrow">INTERACTIVE TOOL / PART 01</p>
+      <h1>Reinin Dichotomies</h1>
+      <p class="subtitle">
+        Select any dichotomy to determine the remaining
+        dichotomies through XOR relations.
+      </p>
+    </section>
+
+    <section class="summary">
+      <div class="summary-stat">
+        <span class="summary-label">POSSIBLE COMBINATIONS</span>
+        <strong id="possibility-count">16</strong>
+      </div>
+      <div class="summary-stat">
+        <span class="summary-label">SELECTED</span>
+        <strong id="selected-count">0</strong>
+      </div>
+      <button id="clear-button" class="clear-button">
+        Clear all
+      </button>
+    </section>
+
+    <section class="type-result">
+      <div>
+        <p class="eyebrow">SOCIONICS TYPE</p>
+        <h2 id="type-result">Undetermined</h2>
+        <p id="jungian-result" class="hint">
+          Select dichotomies to determine a type.
+        </p>
+      </div>
+      <span id="type-status" class="type-status">16 possibilities</span>
+    </section>
+
+    <section class="dichotomy-section">
+      <div class="section-heading">
+        <div>
+          <h2>Jungian Basis & Reinin Dichotomies</h2>
+          <p class="hint">Select either side of a dichotomy.</p>
+        </div>
+        <span class="hint">15 dichotomies</span>
+      </div>
+
+      <div id="dichotomy-list" class="dichotomy-list"></div>
+    </section>
+
+    <section class="results">
+      <div class="section-heading">
+        <div>
+          <h2>Possible Types</h2>
+          <p class="hint">Remaining compatible type combinations.</p>
+        </div>
+      </div>
+      <div id="candidate-list" class="candidate-list"></div>
+    </section>
+
+    <section class="legend">
+      <h2>Legend</h2>
+      <div class="legend-items">
+        <span><i class="dot selected-dot"></i> Selected</span>
+        <span><i class="dot derived-dot"></i> Derived / Locked</span>
+        <span><i class="dot unknown-dot"></i> Undetermined</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>SOCIONICS INFORMATION PROJECT</footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
