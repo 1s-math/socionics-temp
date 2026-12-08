@@ -4,7 +4,7 @@ const DICHOTOMIES = [
   { code: "E", label: "E", names: ["Extroversion", "Introversion"] },
   { code: "N", label: "N", names: ["Intuitive", "Sensing"] },
   { code: "T", label: "T", names: ["Logical", "Ethical"] },
-  { code: "P", label: "p / j", names: ["Irrational", "Rational"] },
+  { code: "P", label: "p", names: ["Irrational", "Rational"] },
 
   { code: "EN", label: "EN", names: ["Carefree", "Farsighted"] },
   { code: "ET", label: "ET", names: ["Yielding", "Obstinate"] },
